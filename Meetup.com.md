@@ -46,3 +46,13 @@
 `https://api.meetup.com/2/open_events?&sign=true&photo-host=public&country=UA&city=Kyiv&category=4,6,34&radius=50&page=150`
 
 Мабуть, самий адекватний метод.
+
+### [Dashboard](https://secure.meetup.com/meetup_api/console/?path=/dashboard)
+
+З цікавого:
+
+```
+stats
+  nearby_events - Number of upcoming events in the member's local area, returned when there are no upcoming events
+  upcoming_events - Number of upcoming Meetup events in member's groups
+```
