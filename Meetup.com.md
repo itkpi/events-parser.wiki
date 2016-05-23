@@ -1,0 +1,48 @@
+Для того щоб запустити щось, треба згенерувати Signed URL.
+
+### [Усі категорії](https://secure.meetup.com/meetup_api/console/?path=/2/categories)
+
+`https://api.meetup.com/2/categories?&sign=true&photo-host=public&page=200`
+
+### [Усі мітап-групи по категоріям](https://secure.meetup.com/meetup_api/console/?path=/find/groups)
+
+`https://api.meetup.com/find/groups?&sign=true&photo-host=public&location=Kyiv&radius=50&category=4,6,34&page=150`
+
+Категорії груп, що нас можуть зацікавити:
+```
+{
+
+    "name": "Community & Environment",
+    "sort_name": "Community & Environment",
+    "id": 4,
+    "shortname": "Community"
+
+},
+{
+
+    "name": "Education & Learning",
+    "sort_name": "Education & Learning",
+    "id": 6,
+    "shortname": "Education"
+
+},
+{
+
+    "name": "Tech",
+    "sort_name": "Tech",
+    "id": 34,
+    "shortname": "Tech"
+
+},
+```
+
+У всіх груп є поле `"next_event": {`
+
+
+А [тут](http://www.meetup.com/meetup_api/docs/:urlname/#get), крім `next_event` описується `last_event`. Та найкраще підійде поле `event_sample`
+
+### [OpenEvents](https://secure.meetup.com/meetup_api/console/?path=/find/groups) - івенти по території
+
+`https://api.meetup.com/2/open_events?&sign=true&photo-host=public&country=UA&city=Kyiv&category=4,6,34&radius=50&page=150`
+
+Мабуть, самий адекватний метод.
