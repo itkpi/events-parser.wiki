@@ -6,7 +6,7 @@
 
 ### [Усі мітап-групи по категоріям](https://secure.meetup.com/meetup_api/console/?path=/find/groups)
 
-`https://api.meetup.com/find/groups?&sign=true&photo-host=public&location=Kyiv&radius=50&category=4,6,34&page=150`
+`https://api.meetup.com/find/groups?&sign=true&photo-host=public&country=UA&location=Kyiv&radius=50&category=4,6,34&page=150&only=next_event,link,group_photo,photos`
 
 Категорії груп, що нас можуть зацікавити:
 ```
@@ -43,7 +43,7 @@
 
 ### [OpenEvents](https://secure.meetup.com/meetup_api/console/?path=%2F2%2Fopen_events) - івенти по території
 
-`https://api.meetup.com/2/open_events?&sign=true&photo-host=public&country=UA&city=Kyiv&category=4,6,34&radius=50&page=150`
+`https://api.meetup.com/find/groups?&sign=true&photo-host=public&country=UA&location=Kyiv&radius=50&category=4,6,34&page=150&only=next_event,link,group_photo,photos`
 
 Мабуть, самий адекватний метод.
 
